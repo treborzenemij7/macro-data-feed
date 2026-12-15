@@ -1,264 +1,65 @@
 {
-  "updated_utc": "2026-12-14T17:10:30.950914+00:00",
+  "updated_utc": "2026-12-15T13:27:32.094846+00:00",
   "fred": {
     "DFII10": {
-      "realtime_start": "2026-12-11",
-      "realtime_end": "2026-12-11",
-      "date": "2026-12-10",
-      "value": "2.8"
+      "realtime_start": "2026-12-14",
+      "realtime_end": "2026-12-14",
+      "date": "2026-12-11",
+      "value": "2.79"
     },
     "DGS2": {
-      "realtime_start": "2026-12-12",
-      "realtime_end": "2026-12-12",
-      "date": "2026-12-10",
-      "value": "4.78"
+      "realtime_start": "2026-12-14",
+      "realtime_end": "2026-12-14",
+      "date": "2026-12-11",
+      "value": "4.74"
     },
     "DGS10": {
-      "realtime_start": "2026-12-11",
-      "realtime_end": "2026-12-11",
-      "date": "2026-12-10",
-      "value": "4.93"
+      "realtime_start": "2026-12-14",
+      "realtime_end": "2026-12-14",
+      "date": "2026-12-11",
+      "value": "4.88"
     },
     "DTWEXBGS": {
-      "realtime_start": "2026-12-11",
-      "realtime_end": "2026-12-11",
-      "date": "2026-12-04",
-      "value": "124.5892"
+      "realtime_start": "2026-12-15",
+      "realtime_end": "2026-12-15",
+      "date": "2026-12-11",
+      "value": "125.1602"
     }
   },
   "finnhub": {
     "QQQ": {
-      "c": 639.01,
-      "d": -1.56,
-      "dp": -0.2435,
+      "c": 631.8,
+      "d": -8.77,
+      "dp": -1.3691,
       "h": 650.16,
-      "l": 638.45,
-      "o": 642.22,
+      "l": 631.74,
+      "o": 641.58,
       "pc": 640.57,
-      "t": 1797268223
+      "t": 1797282000
     },
     "SPY": {
-      "c": 703.12,
-      "d": -2.17,
-      "dp": -0.3077,
+      "c": 697.43,
+      "d": -7.86,
+      "dp": -1.1144,
       "h": 711.64,
-      "l": 702.435,
-      "o": 708.92,
+      "l": 697.33,
+      "o": 707.55,
       "pc": 705.29,
-      "t": 1797268223
+      "t": 1797282000
     },
     "GLD": {
-      "c": 335.59,
-      "d": -5.2,
-      "dp": -1.5259,
+      "c": 335.36,
+      "d": -5.43,
+      "dp": -1.5934,
       "h": 338.855,
-      "l": 335.221,
-      "o": 338.42,
+      "l": 334.66,
+      "o": 338.54,
       "pc": 340.79,
-      "t": 1797268223
+      "t": 1797282000
     }
   },
-  "twelvedata": {
-    "XAU/USD": {
-      "symbol": "XAU/USD",
-      "name": "Gold Spot / US Dollar",
-      "exchange": "Forex",
-      "datetime": "2026-12-14",
-      "timestamp": 1797192000,
-      "last_quote_at": 1797268200,
-      "open": "3729.00186",
-      "high": "3749.84553",
-      "low": "3661.52832",
-      "close": "3665.76101",
-      "previous_close": "3729.03905",
-      "change": "-63.27804",
-      "percent_change": "-1.69690",
-      "is_market_open": true,
-      "fifty_two_week": {
-        "low": "3426.47957",
-        "high": "5595.45996",
-        "low_change": "239.28144",
-        "high_change": "-1929.69895",
-        "low_change_percent": "6.98330",
-        "high_change_percent": "-34.48687",
-        "range": "3426.479570 - 5595.459961"
-      }
-    },
-    "EUR/USD": {
-      "symbol": "EUR/USD",
-      "name": "Euro / US Dollar",
-      "exchange": "Forex",
-      "datetime": "2026-12-14",
-      "timestamp": 1797192000,
-      "last_quote_at": 1797268200,
-      "open": "1.0781",
-      "high": "1.07935",
-      "low": "1.07377",
-      "close": "1.07395",
-      "previous_close": "1.0781",
-      "change": "-0.0041500000",
-      "percent_change": "-0.38493646",
-      "is_market_open": true,
-      "fifty_two_week": {
-        "low": "1.07377",
-        "high": "1.20656",
-        "low_change": "0.00018000000",
-        "high_change": "-0.13261000",
-        "low_change_percent": "0.016763366",
-        "high_change_percent": "-10.99075",
-        "range": "1.073770 - 1.206560"
-      }
-    },
-    "GBP/USD": {
-      "symbol": "GBP/USD",
-      "name": "British Pound / US Dollar",
-      "exchange": "Forex",
-      "datetime": "2026-12-14",
-      "timestamp": 1797192000,
-      "last_quote_at": 1797268200,
-      "open": "1.29202",
-      "high": "1.2932",
-      "low": "1.28491",
-      "close": "1.28514",
-      "previous_close": "1.29206",
-      "change": "-0.0069200000",
-      "percent_change": "-0.53557884",
-      "is_market_open": true,
-      "fifty_two_week": {
-        "low": "1.28491",
-        "high": "1.38621",
-        "low_change": "0.00023000000",
-        "high_change": "-0.10107",
-        "low_change_percent": "0.017900086",
-        "high_change_percent": "-7.29110",
-        "range": "1.284910 - 1.386210"
-      }
-    },
-    "USD/JPY": {
-      "symbol": "USD/JPY",
-      "name": "US Dollar / Japanese Yen",
-      "exchange": "Forex",
-      "datetime": "2026-12-14",
-      "timestamp": 1797192000,
-      "last_quote_at": 1797268200,
-      "open": "161.40392",
-      "high": "161.98696",
-      "low": "161.18273",
-      "close": "161.81307",
-      "previous_close": "161.36466",
-      "change": "0.44841000",
-      "percent_change": "0.27788612",
-      "is_market_open": true,
-      "fifty_two_week": {
-        "low": "152.0463",
-        "high": "164.08805",
-        "low_change": "9.76677",
-        "high_change": "-2.27498",
-        "low_change_percent": "6.42355",
-        "high_change_percent": "-1.38644",
-        "range": "152.046300 - 164.088050"
-      }
-    },
-    "USD/CHF": {
-      "symbol": "USD/CHF",
-      "name": "US Dollar / Swiss Franc",
-      "exchange": "Forex",
-      "datetime": "2026-12-14",
-      "timestamp": 1797192000,
-      "last_quote_at": 1797268200,
-      "open": "0.86213",
-      "high": "0.86803",
-      "low": "0.85907",
-      "close": "0.86653",
-      "previous_close": "0.86217",
-      "change": "0.0043600000",
-      "percent_change": "0.50570073",
-      "is_market_open": true,
-      "fifty_two_week": {
-        "low": "0.76069",
-        "high": "0.86803",
-        "low_change": "0.10584000",
-        "high_change": "-0.0015000000",
-        "low_change_percent": "13.91368",
-        "high_change_percent": "-0.17280509",
-        "range": "0.760690 - 0.868030"
-      }
-    },
-    "AUD/USD": {
-      "symbol": "AUD/USD",
-      "name": "Australian Dollar / US Dollar",
-      "exchange": "Forex",
-      "datetime": "2026-12-14",
-      "timestamp": 1797192000,
-      "last_quote_at": 1797268200,
-      "open": "0.65222",
-      "high": "0.65398",
-      "low": "0.64547",
-      "close": "0.64557",
-      "previous_close": "0.65221",
-      "change": "-0.0066400000",
-      "percent_change": "-1.018077",
-      "is_market_open": true,
-      "fifty_two_week": {
-        "low": "0.64547",
-        "high": "0.72804",
-        "low_change": "0.000100000000",
-        "high_change": "-0.082470000",
-        "low_change_percent": "0.015492587",
-        "high_change_percent": "-11.32767",
-        "range": "0.645470 - 0.728040"
-      }
-    },
-    "USD/CAD": {
-      "symbol": "USD/CAD",
-      "name": "US Dollar / Canadian Dollar",
-      "exchange": "Forex",
-      "datetime": "2026-12-14",
-      "timestamp": 1797192000,
-      "last_quote_at": 1797268200,
-      "open": "1.43806",
-      "high": "1.44486",
-      "low": "1.43686",
-      "close": "1.44298",
-      "previous_close": "1.43812",
-      "change": "0.0048600000",
-      "percent_change": "0.33794120",
-      "is_market_open": true,
-      "fifty_two_week": {
-        "low": "1.34824",
-        "high": "1.44486",
-        "low_change": "0.094740000",
-        "high_change": "-0.0018800000",
-        "low_change_percent": "7.026939",
-        "high_change_percent": "-0.13011641",
-        "range": "1.348240 - 1.444860"
-      }
-    },
-    "NZD/USD": {
-      "symbol": "NZD/USD",
-      "name": "New Zealand Dollar / US Dollar",
-      "exchange": "Forex",
-      "datetime": "2026-12-14",
-      "timestamp": 1797192000,
-      "last_quote_at": 1797268200,
-      "open": "0.53839",
-      "high": "0.53905",
-      "low": "0.53493",
-      "close": "0.53508",
-      "previous_close": "0.53841",
-      "change": "-0.0033300000",
-      "percent_change": "-0.61848777",
-      "is_market_open": true,
-      "fifty_two_week": {
-        "low": "0.53451",
-        "high": "1.71632",
-        "low_change": "0.00057000000",
-        "high_change": "-1.18124",
-        "low_change_percent": "0.10663973",
-        "high_change_percent": "-68.82400",
-        "range": "0.534510 - 1.716320"
-      }
-    }
-  },
-  "errors": []
+  "twelvedata": {},
+  "errors": [
+    "TwelveData: HTTPError"
+  ]
 }
