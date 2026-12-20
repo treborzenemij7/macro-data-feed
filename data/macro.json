@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-20T17:54:21.189567+00:00",
+  "updated_utc": "2026-12-20T21:23:55.851956+00:00",
   "fred": {
     "DFII10": {
       "realtime_start": "2026-12-18",
@@ -20,8 +20,8 @@
       "value": "4.99"
     },
     "DTWEXBGS": {
-      "realtime_start": "2026-12-14",
-      "realtime_end": "2026-12-14",
+      "realtime_start": "2026-12-15",
+      "realtime_end": "2026-12-15",
       "date": "2026-12-11",
       "value": "125.1602"
     }
